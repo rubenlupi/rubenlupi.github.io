@@ -2,6 +2,11 @@
 title: "Holocracia agéntica: ¿y si el conflicto fuera un mecanismo de evolución?"
 description: "Una hipótesis: una organización de agentes podría mejorar no solo aprendiendo a ejecutar tareas, sino aprendiendo a organizarse."
 date: 2026-12-13
+seriesPart:
+  title: "Organizaciones agénticas evolutivas"
+  slug: evolutionary-agentic-organizations
+  number: 1
+  total: 4
 topics: ["Systems & Organizations", "Software Engineering"]
 tags: ["Holacracy", "Agentic Systems", "Systems Thinking", "Conway's Law", "Mechanism Design"]
 lang: es

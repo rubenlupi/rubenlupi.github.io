@@ -2,6 +2,11 @@
 title: "Agentic Holacracy: What If Conflict Were a Mechanism for Evolution?"
 description: "A hypothesis: an organization of agents could improve not only by learning to perform tasks, but by learning to organize itself."
 date: 2026-12-13
+seriesPart:
+  title: "Evolutionary Agentic Organizations"
+  slug: evolutionary-agentic-organizations
+  number: 1
+  total: 4
 topics: ["Systems & Organizations", "Software Engineering"]
 tags: ["Holacracy", "Agentic Systems", "Systems Thinking", "Conway's Law", "Mechanism Design"]
 draft: false
